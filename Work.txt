@@ -1,0 +1,41 @@
+City Hotspot Identification Using Smart Cyber Physical Social System
+
+
+city_hotspot_identification
+
+
+
+IEEE Transaction Access on Social Network,Volume:12,Issue Date:6.May.2024
+
+
+
+Members
+-------
+
+Fid	
+Address	
+City	
+Country	
+Latitude	
+Longitude	
+Cyber_Physical_Systems	
+Status
+Hash Code
+
+
+
+Database
+--------
+
+Fid
+adr
+ci
+cou
+lat
+lon
+cps
+sta
+hc
+
+
+
